@@ -1,7 +1,7 @@
 import type Database from 'better-sqlite3';
 import { pathToFileURL } from 'node:url';
 import 'dotenv/config';
-import { ALL_UNIVERSITIES } from '../src/data/nirfInstitutions';
+import { ALL_UNIVERSITIES } from './nirfInstitutions';
 import { EVENT_COVER_OPTIONS, resolveEventImage } from '../src/utils/eventImages';
 import type { EventRecord, Registration, User } from '../src/types';
 import { createDatabase } from './db';
